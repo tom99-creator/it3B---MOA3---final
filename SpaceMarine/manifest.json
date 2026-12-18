@@ -1,0 +1,22 @@
+{
+    "name": "PWA Space MARINE",
+    "short_name": "SPACE MARINE",
+    "description": "PWA - SPACE MARINE",
+    "start_url": "index.html",
+    "display": "stadalone",
+    "icons": [
+      {
+          "src": "icon192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+  
+      },
+      {
+          "src": "icon192.png",
+          "sizes": "512x512",
+          "type": "image/png"
+      }
+  
+    ]
+  
+  }

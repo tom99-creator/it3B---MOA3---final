@@ -1,0 +1,22 @@
+{
+  "name": "PWA HELLO WORLD",
+  "short_name": "HELLO",
+  "description": "JEDNODUCHÁ PWA - HELLO WORLD, PRVNI APLIKACE",
+  "start_url": "index.html",
+  "display": "stadalone",
+  "icons": [
+    {
+        "src": "icon96.png",
+        "sizes": "96x96",
+        "type": "image/png"
+
+    },
+    {
+        "src": "icon96.png",
+        "sizes": "512Xx512",
+        "type": "image/png"
+    }
+
+  ]
+
+}

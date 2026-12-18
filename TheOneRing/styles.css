@@ -1,0 +1,127 @@
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+body>div {
+    border: 3px solid black;
+    border-radius: 10px;
+    padding: 10px;
+}
+
+ /*PŘESTYLOVÁNÍ CHECKBOXU NA PŘEPÍNAČ */
+/*STYLIZACE LABEL JAKO KONTEJNER*/
+.switch {
+    margin-top: 20px;
+    position: absolute;
+    top: 160px;
+    right: 350px;
+    width: 60px;
+    height: 34px;
+}
+.switch>input{
+    /*skrytí checkboxu, ale stále tam je, abychom mohli přepínat*/
+    height: 0;
+    width: 0;
+    opacity: 0;
+}
+
+/*pozadí přepínače*/
+.slider{
+    position: absolute;
+    cursor: pointer;    /*změna kurzoru --> indikace aktivního prvku*/
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: silver;
+    border-radius: 34px;
+    transition: 0,4s;
+}
+
+/*pozadí přepínače*/
+.slider2{
+    position: absolute;
+    cursor: pointer;    /*změna kurzoru --> indikace aktivního prvku*/
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: silver;
+    border-radius: 34px;
+    transition: 0,4s;
+}
+
+/*posuvník*/
+.slider:before{
+    position: absolute;
+    content: "";
+    height: 26px;
+    width: 26px;
+    left: 4px;
+    bottom: 4px;
+    background-color: white;
+    border-radius: 50%;
+    transition: 0,4s;
+
+}
+
+/* pozadi labelu v zapnutem stavu*/
+input:checked + .slider{
+    background-color: black;
+}
+/*posun kulicky  v zapnutem stavu*/
+input:checked + .slider:before {
+    transform: translateX(26px);
+}
+
+/*posuvník*/
+.slider2:before{
+    position: absolute;
+    content: "";
+    height: 26px;
+    width: 26px;
+    left: 4px;
+    bottom: 4px;
+    background-color: white;
+    border-radius: 50%;
+    transition: 0,4s;
+
+}
+
+/* pozadi labelu v zapnutem stavu*/
+input:checked + .slider2{
+    background-color: black;
+}
+/*posun kulicky  v zapnutem stavu*/
+input:checked + .slider2:before {
+    transform: translateX(26px);
+}
+
+/*pozadí přepínače*/
+.slider2{
+    position: absolute;
+    cursor: pointer;    /*změna kurzoru --> indikace aktivního prvku*/
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: silver;
+    border-radius: 34px;
+    transition: 0,4s;
+}
+.switch2>input{
+    /*skrytí checkboxu, ale stále tam je, abychom mohli přepínat*/
+    height: 0;
+    width: 0;
+    opacity: 0;
+}
+.switch2 {
+    margin-top: 20px;
+    position: relative;
+    display: inline-block;
+    width: 60px;
+    height: 34px;
+}
